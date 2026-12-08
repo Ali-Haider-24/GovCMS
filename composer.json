@@ -58,7 +58,7 @@
         "drupal/externalauth": "2.0.11",
         "drupal/facets": "1.7.0",
         "drupal/fakeobjects": "2.0.1",
-        "drupal/field_group": "4.0.0",
+        "drupal/field_group": "4.1.0",
         "drupal/file_to_media": "1.0.3",
         "drupal/focal_point": "2.1.2",
         "drupal/google_analytics": "4.0.3",
